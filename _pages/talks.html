@@ -1,0 +1,25 @@
+---
+layout: archive
+title: "Talks and presentations"
+permalink: /talks/
+author_profile: true
+---
+
+{% if site.talkmap_link == true %}
+
+<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+
+{% endif %}
+
+{% assign talks_sorted = site.talks | sort: "date" | reverse %}
+{% assign talks_by_year = talks_sorted | group_by_exp: "talk", "talk.date | date: '%Y'" %}
+{% for year in talks_by_year %}
+<section class="timeline-year">
+  <h2 class="timeline-year__label">{{ year.name }}</h2>
+  <div class="timeline">
+    {% for post in year.items %}
+      {% include archive-single-talk.html %}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

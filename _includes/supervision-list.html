@@ -1,0 +1,11 @@
+<ul class="supervision-list">
+{%- for person in site.data.supervision %}
+<li><b>{{ person.name }}</b>{% if person.link %} (<a href="{{ person.link }}">{{ person.link_label | default: "profile" }}</a>){% endif %}
+<ul>
+{%- for role in person.roles %}
+<li><i><u>{{ role.title }}</u></i>{% if role.description %}<br>{{ role.description | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif %}</li>
+{%- endfor %}
+</ul>
+</li>
+{%- endfor %}
+</ul>

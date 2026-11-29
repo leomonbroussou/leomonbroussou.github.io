@@ -1,0 +1,76 @@
+/* ==========================================================================
+    PHOTON THEME - LIGHT VERSION
+    Warm paper, ink, and a single "laser amber" accent for photons.
+    Personal components live in _sass/layout/_personal.scss.
+    ========================================================================== */
+
+/* Typefaces (loaded from Google Fonts in _includes/head/custom.html) */
+$sans-serif                 : "Inter", -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+$serif                      : "Newsreader", Georgia, "Times New Roman", serif;
+$monospace                  : "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+$sans-serif-narrow          : $sans-serif;
+$global-font-family         : $sans-serif;
+$header-font-family         : $serif;
+$caption-font-family        : $sans-serif;
+
+/* Color codes used for the theme */
+$primary-color              : #2945b8;
+$gray                       : #6b6f78;
+$dark-gray                  : mix(#000, $gray, 40%);
+$darker-gray                : mix(#000, $gray, 60%);
+$light-gray                 : mix(#fff, $gray, 50%);
+$lighter-gray               : mix(#fff, $gray, 90%);
+
+/* Color codes used for the site */
+$danger-color               : #c2410c;
+$info-color                 : #2945b8;
+$notice-color               : #6b6f78;
+$success-color              : #3f8f5a;
+$warning-color              : #d97706;
+
+/* Other basic settings for the template */
+$border-radius              : 6px;
+$box-shadow                 : 0 1px 2px rgba(28, 30, 35, 0.08);
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+:root {
+    /* personal palette */
+    --paper                             : #f7f5f0;
+    --paper-2                           : #efebe3;
+    --card                              : #fffdf8;
+    --ink                               : #1c1e23;
+    --ink-soft                          : #555b66;
+    --rule                              : #e2ddd2;
+    --accent                            : #2945b8;
+    --accent-hover                      : #182c80;
+    --photon                            : #f07c1c;
+    --photon-text                       : #b0510a;
+    --photon-wash                       : rgba(240, 124, 28, 0.12);
+    --chip-line                         : #b8b1a3;
+    --chip-det                          : #1c1e23;
+    --chip-die                          : #fbf9f4;
+    --figure-bg                         : #ffffff;
+
+    /* template variables mapped onto the palette */
+    --global-base-color                 : var(--accent);
+    --global-bg-color                   : var(--paper);
+    --global-footer-bg-color            : var(--paper-2);
+    --global-border-color               : var(--rule);
+    --global-dark-border-color          : #cfc8ba;
+    --global-code-background-color      : var(--paper-2);
+    --global-code-text-color            : var(--ink);
+    --global-fig-caption-color          : var(--ink-soft);
+    --global-link-color                 : var(--accent);
+    --global-link-color-hover           : var(--accent-hover);
+    --global-link-color-visited         : var(--accent);
+    --global-masthead-link-color        : var(--ink-soft);
+    --global-masthead-link-color-hover  : var(--ink);
+    --global-text-color                 : var(--ink);
+    --global-text-color-light           : var(--ink-soft);
+    --global-thead-color                : var(--paper-2);
+}

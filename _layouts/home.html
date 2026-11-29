@@ -1,0 +1,102 @@
+---
+layout: default
+---
+
+{% include base_path %}
+{% assign author = site.author %}
+
+<div id="main" role="main" class="home">
+
+  <header class="hero">
+    <div class="hero__text">
+      {% if page.eyebrow %}<p class="hero__eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1 class="hero__name">{{ author.name }}</h1>
+      {% if page.roles %}
+      <ul class="hero__roles">
+        {% for role in page.roles %}<li>{{ role | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+      <ul class="hero__links">
+        {% if author.email %}<li><a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a></li>{% endif %}
+        {% if author.qsl_lab %}<li><a href="{{ author.qsl_lab }}"><img src="{{ base_path }}/images/qsl-logo.png" alt="" />QSL</a></li>{% endif %}
+        {% if author.googlescholar %}<li><a href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Scholar</a></li>{% endif %}
+        {% if author.arxiv %}<li><a href="{{ author.arxiv }}"><i class="ai ai-arxiv" aria-hidden="true"></i>arXiv</a></li>{% endif %}
+        {% if author.orcid %}<li><a href="{{ author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a></li>{% endif %}
+        {% if author.github %}<li><a href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>{% endif %}
+        {% if author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>{% endif %}
+      </ul>
+    </div>
+    <figure class="hero__photo">
+      <img src="{{ author.avatar | prepend: '/images/' | prepend: base_path }}" alt="Portrait of {{ author.name }}" width="860" height="862" fetchpriority="high" />
+    </figure>
+  </header>
+
+  <section class="home-section" id="about">
+    <h2 class="home-section__title"><span class="home-section__index">01</span>About</h2>
+    <div class="home-about">
+      {{ content }}
+    </div>
+  </section>
+
+  {% if site.data.research %}
+  <section class="home-section" id="research">
+    <h2 class="home-section__title"><span class="home-section__index">02</span>Research</h2>
+    <div class="themes">
+      {% for theme in site.data.research %}
+      <article class="theme">
+        {% if theme.glyph %}{% capture glyph_path %}glyphs/{{ theme.glyph }}.svg{% endcapture %}{% include {{ glyph_path }} %}{% endif %}
+        <h3>{{ theme.title }}</h3>
+        <p>{{ theme.text }}</p>
+        {% if theme.papers %}
+        <ul class="theme__links">
+          {% for paper_url in theme.papers %}
+            {% assign paper = site.publications | where: "url", paper_url | first %}
+            {% if paper %}<li><a href="{{ base_path }}{{ paper.url }}">{{ paper.title }}</a><span class="theme__venue">{{ paper.venue | remove: "arXiv preprint " }} · {{ paper.date | date: "%Y" }}</span></li>{% endif %}
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if site.data.news %}
+  <section class="home-section" id="news">
+    <h2 class="home-section__title"><span class="home-section__index">03</span>News</h2>
+    <ol class="news">
+      {% for item in site.data.news limit: 6 %}
+      <li><time>{{ item.date }}</time><p>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></li>
+      {% endfor %}
+    </ol>
+    {% if site.data.news.size > 6 %}
+    <details class="news-more">
+      <summary>Earlier news</summary>
+      <ol class="news">
+        {% for item in site.data.news offset: 6 %}
+        <li><time>{{ item.date }}</time><p>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p></li>
+        {% endfor %}
+      </ol>
+    </details>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  {% assign selected = site.publications | where: "selected", true | sort: "date" | reverse %}
+  {% if selected.size > 0 %}
+  <section class="home-section" id="selected-publications">
+    <h2 class="home-section__title"><span class="home-section__index">04</span>Selected publications</h2>
+    <div class="selected">
+      {% for pub in selected %}
+      <a class="selected__item" href="{{ base_path }}{{ pub.url }}">
+        {% if pub.thumbnail %}<span class="selected__thumb"><img src="{{ base_path }}{{ pub.thumbnail }}" alt="" loading="lazy" /></span>{% endif %}
+        <span class="selected__venue">{{ pub.venue }} · {{ pub.date | date: "%Y" }}</span>
+        <span class="selected__title">{{ pub.title }}</span>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="home-more"><a href="{{ base_path }}/publications/">All publications →</a></p>
+  </section>
+  {% endif %}
+
+</div>

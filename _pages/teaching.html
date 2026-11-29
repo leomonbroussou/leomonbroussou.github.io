@@ -1,0 +1,16 @@
+---
+layout: archive
+title: "Teaching"
+permalink: /teaching/
+author_profile: true
+---
+
+{% include base_path %}
+
+<h2>Supervision</h2><hr />
+{% include supervision-list.html %}
+
+<h2>Classes</h2><hr />
+{% for post in site.teaching reversed %}
+  {% include archive-single.html %}
+{% endfor %}

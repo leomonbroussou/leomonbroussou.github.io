@@ -1,0 +1,14 @@
+{% include base_path %}
+
+<div class="site-footer">
+  <p class="site-footer__id">{% include glyphs/logo.svg %}<span>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</span></p>
+  <ul class="site-footer__links">
+    {% if site.author.email %}<li><a href="mailto:{{ site.author.email }}">Email</a></li>{% endif %}
+    {% if site.author.googlescholar %}<li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>{% endif %}
+    {% if site.author.arxiv %}<li><a href="{{ site.author.arxiv }}">arXiv</a></li>{% endif %}
+    {% if site.author.orcid %}<li><a href="{{ site.author.orcid }}">ORCID</a></li>{% endif %}
+    {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>{% endif %}
+    {% if site.author.linkedin %}<li><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a></li>{% endif %}
+  </ul>
+  <p class="site-footer__meta">Last updated {{ "now" | date: '%B %Y' }} · <a href="{{ base_path }}/sitemap/">Sitemap</a></p>
+</div>

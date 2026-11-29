@@ -1,0 +1,42 @@
+# News shown on the home page, most recent first.
+# The first 6 items are shown; the rest go under "Earlier news".
+# `date` is free text; `text` accepts Markdown (links, *italics*).
+
+- date: "2027"
+  text: "Joining [Télécom SudParis](https://www.telecom-sudparis.eu/en/) (Institut Polytechnique de Paris) as *Maître de Conférences*, on the [Hi!Paris](https://hi-paris.fr/) chair “Computational methods for AI”, in the [SAMOVAR](https://samovar.telecom-sudparis.eu/) laboratory."
+
+- date: "Dec 2026"
+  text: "At [QTML 2026](/talks/2026-12-06-qtml-2026) (Stellenbosch, from 6 December), two talks present our work: representation theory for passive linear optics, by Hela Mhiri, and scalable quantum graph neural networks, by Snehal Raj."
+
+- date: "Nov 2026"
+  text: "Invited seminars at [QURIOSITY](/talks/2026-11-02-quriosity-seminar) (Inria & Télécom Paris), [Laboratoire Albert Fert](/talks/2026-11-10-albert-fert-seminar) and [INESC TEC – INL](/talks/2026-11-24-inesc-tec-inl-seminar)."
+
+- date: "Autumn 2026"
+  text: "Feroz Hassan started his PhD with Elham Kashefi and me at the Quantum Software Lab, funded by Nomura. Felix Halbert will join as a PhD student in January 2027."
+
+- date: "Sep 2026"
+  text: "Invited talk at [FQC 2026](https://fqc-conf.github.io/) (UCL, London): *Subspace-Preserving Quantum Machine Learning*."
+
+- date: "Aug 2026"
+  text: "New review on arXiv: [Hybrid Quantum Neural Networks: Theory, Implementations, and Applications](/publication/2026-08-02-hybrid-quantum-neural-networks-review)."
+
+- date: "Jul 2026"
+  text: "New preprint: [Classical simulation and model concentration in passive linear optics](/publication/2026-07-27-classical-simulation-passive-linear-optics)."
+
+- date: "Jun 2026"
+  text: "New preprint: [Scalable Message-Passing Quantum Graph Neural Networks in the Weisfeiler-Leman Hierarchy](/publication/2026-06-25-scalable-quantum-graph-neural-networks)."
+
+- date: "Apr 2026"
+  text: "New preprint: [Boson sampling beyond the dilute regime: second moments and anti-concentration](/publication/2026-04-01-boson-sampling-dilute-regime)."
+
+- date: "Mar 2026"
+  text: "Qualified for *Maître de Conférences* positions by the French Ministry of Higher Education and Research (sections 27 and 61)."
+
+- date: "Early 2026"
+  text: "Joined the [Quantum Software Lab](https://www.quantumsoftwarelab.com) (University of Edinburgh) as a Research Associate, and Terra Quantum as Lead Quantum Machine Learning Researcher."
+
+- date: "Nov 2025"
+  text: "Defended my PhD, [*Quantum Machine Learning for Industrial Applications*](/publication/2025-11-26-phd-thesis), at Sorbonne Université (LIP6)."
+
+- date: "Nov 2025"
+  text: "Our [photonic quantum convolutional neural network](/publication/2025-11-01-photonic-qcnn-adaptive-state-injection) made the cover of *Advanced Photonics* (Vol. 7, Issue 6)."

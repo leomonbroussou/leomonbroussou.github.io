@@ -1,0 +1,30 @@
+# Supervision & mentoring, most recent first.
+# Rendered on both the CV page and the Teaching page by _includes/supervision-list.html.
+# `link` is optional; `description` accepts Markdown (links, *italics*).
+
+- name: "Feroz Hassan"
+  link: "https://www.quantumsoftwarelab.com/qsl-researchers/feroz-hassan"
+  link_label: "QSL page"
+  roles:
+    - title: "PhD student, Quantum Software Lab, University of Edinburgh, 2026-present"
+      description: "Co-supervised with Elham Kashefi, jointly with Jan Novotný at Nomura, and funded by Nomura. His research focuses on quantum algorithms and methods for quantitative finance, with further interests in complexity theory, photonic quantum computing, linear optics, and hybrid quantum–classical algorithms."
+    - title: "Research Assistant, Quantum Software Lab, University of Edinburgh, Mar.2026-Oct.2026"
+      description: "Research assistant on the photonic testbed project."
+
+- name: "Felix Halbert"
+  roles:
+    - title: "Incoming PhD student, from Jan.2027"
+      description: "Will start his PhD co-supervised with Elham Kashefi."
+    - title: "Research Intern, C12, Mar.2026-Jun.2026"
+      description: "Research internship at C12 in partnership with LIP6 (Sorbonne Université) and the Quantum Software Lab (University of Edinburgh)."
+
+- name: "Dmitrii Zhiganov"
+  roles:
+    - title: "Junior Research Engineer, Terra Quantum, Jan.2026-Dec.2026"
+    - title: "Master's intern (M1), Paris Physics Master"
+      description: "Internship thesis: *Warm-Start Strategies and Shot-Complexity Analysis for Hamming-Weight-Preserving Quantum Machine Learning Circuits*."
+
+- name: "Letao Wang"
+  roles:
+    - title: "Master's intern, LIP6, CNRS, 2023"
+      description: "6-month internship supervision, as part of his ARTeQ (Ecole Normale Supérieure Paris-Saclay) diploma, completed between his two years of the Master Parisien de Recherche en Informatique (MPRI) at Université Paris Cité."

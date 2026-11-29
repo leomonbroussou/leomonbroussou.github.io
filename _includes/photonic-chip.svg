@@ -1,0 +1,70 @@
+<svg class="chip" viewBox="0 0 940 212" role="img" aria-labelledby="chip-title chip-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="chip-title">A linear-optical chip with adaptive state injection</title>
+<desc id="chip-desc">Six waveguides with single-photon sources on the left, a mesh of beam splitters and phase shifters, a mid-circuit detector whose outcome triggers the injection of a new photon, and detectors on every output.</desc>
+<style>@keyframes chip-flow{from{stroke-dashoffset:18}to{stroke-dashoffset:-1120}}@keyframes chip-flow-inj{from{stroke-dashoffset:545.7}to{stroke-dashoffset:-592.3}}@keyframes chip-click{0%,38.6%{fill:var(--chip-det)}40.6%{fill:var(--photon)}46.6%,100%{fill:var(--chip-det)}}@keyframes chip-inject{0%,46.9%{transform:scale(1)}49.4%{transform:scale(1.5)}54.9%,100%{transform:scale(1)}}</style>
+<rect class="chip__die" x="12" y="12" width="916" height="186" rx="14"/>
+<g class="chip__guides">
+<path class="chip__guide" d="M38 36H71C81 36 81 46 91 46H105C115 46 115 36 125 36H211C221 36 221 46 231 46H245C255 46 255 36 265 36H351C361 36 361 46 371 46H385C395 46 395 36 405 36H491C501 36 501 46 511 46H525C535 46 535 36 545 36H631C641 36 641 46 651 46H665C675 46 675 36 685 36H771C781 36 781 46 791 46H805C815 46 815 36 825 36H896"/>
+<path class="chip__guide" d="M38 62H71C81 62 81 52 91 52H105C115 52 115 62 125 62H141C151 62 151 72 161 72H175C185 72 185 62 195 62H211C221 62 221 52 231 52H245C255 52 255 62 265 62H281C291 62 291 72 301 72H315C325 72 325 62 335 62H351C361 62 361 52 371 52H385C395 52 395 62 405 62H421C431 62 431 72 441 72H455C465 72 465 62 475 62H491C501 62 501 52 511 52H525C535 52 535 62 545 62H561C571 62 571 72 581 72H595C605 72 605 62 615 62H631C641 62 641 52 651 52H665C675 52 675 62 685 62H701C711 62 711 72 721 72H735C745 72 745 62 755 62H771C781 62 781 52 791 52H805C815 52 815 62 825 62H841C851 62 851 72 861 72H875C885 72 885 62 895 62H896"/>
+<path class="chip__guide" d="M38 88H71C81 88 81 98 91 98H105C115 98 115 88 125 88H141C151 88 151 78 161 78H175C185 78 185 88 195 88H211C221 88 221 98 231 98H245C255 98 255 88 265 88H281C291 88 291 78 301 78H315C325 78 325 88 335 88H351C361 88 361 98 371 98H385C395 98 395 88 405 88H421C431 88 431 78 441 78H455C465 78 465 88 475 88H491C501 88 501 98 511 98H525C535 98 535 88 545 88H561C571 88 571 78 581 78H595C605 78 605 88 615 88H631C641 88 641 98 651 98H665C675 98 675 88 685 88H701C711 88 711 78 721 78H735C745 78 745 88 755 88H771C781 88 781 98 791 98H805C815 98 815 88 825 88H841C851 88 851 78 861 78H875C885 78 885 88 895 88H896"/>
+<path class="chip__guide" d="M38 114H71C81 114 81 104 91 104H105C115 104 115 114 125 114H141C151 114 151 124 161 124H175C185 124 185 114 195 114H211C221 114 221 104 231 104H245C255 104 255 114 265 114H281C291 114 291 124 301 124H315C325 124 325 114 335 114H351C361 114 361 104 371 104H385C395 104 395 114 405 114H421C431 114 431 124 441 124H455C465 124 465 114 475 114H491C501 114 501 104 511 104H525C535 104 535 114 545 114H561C571 114 571 124 581 124H595C605 124 605 114 615 114H631C641 114 641 104 651 104H665C675 104 675 114 685 114H701C711 114 711 124 721 124H735C745 124 745 114 755 114H771C781 114 781 104 791 104H805C815 104 815 114 825 114H841C851 114 851 124 861 124H875C885 124 885 114 895 114H896"/>
+<path class="chip__guide" d="M38 140H71C81 140 81 150 91 150H105C115 150 115 140 125 140H141C151 140 151 130 161 130H175C185 130 185 140 195 140H211C221 140 221 150 231 150H245C255 150 255 140 265 140H281C291 140 291 130 301 130H315C325 130 325 140 335 140H351C361 140 361 150 371 150H385C395 150 395 140 405 140H421C431 140 431 130 441 130H455C465 130 465 140 475 140H561C571 140 571 130 581 130H595C605 130 605 140 615 140H631C641 140 641 150 651 150H665C675 150 675 140 685 140H701C711 140 711 130 721 130H735C745 130 745 140 755 140H771C781 140 781 150 791 150H805C815 150 815 140 825 140H841C851 140 851 130 861 130H875C885 130 885 140 895 140H896"/>
+<path class="chip__guide" d="M38 166H71C81 166 81 156 91 156H105C115 156 115 166 125 166H211C221 166 221 156 231 156H245C255 156 255 166 265 166H351C361 166 361 156 371 156H385C395 156 395 166 405 166H448"/>
+<path class="chip__guide" d="M547 166H631C641 166 641 156 651 156H665C675 156 675 166 685 166H771C781 166 781 156 791 156H805C815 156 815 166 825 166H896"/>
+</g>
+<g class="chip__heaters">
+<rect class="chip__heater" x="58.5" y="33.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="58.5" y="85.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="58.5" y="137.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="128.5" y="59.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="128.5" y="111.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="198.5" y="33.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="198.5" y="85.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="198.5" y="137.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="268.5" y="59.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="268.5" y="111.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="338.5" y="33.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="338.5" y="85.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="338.5" y="137.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="408.5" y="59.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="408.5" y="111.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="478.5" y="33.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="478.5" y="85.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="548.5" y="59.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="548.5" y="111.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="618.5" y="33.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="618.5" y="85.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="618.5" y="137.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="688.5" y="59.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="688.5" y="111.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="758.5" y="33.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="758.5" y="85.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="758.5" y="137.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="828.5" y="59.5" width="9" height="5" rx="1"/>
+<rect class="chip__heater" x="828.5" y="111.5" width="9" height="5" rx="1"/>
+</g>
+<path class="chip__ff" d="M456 173 C474 196 519 196 539 173"/>
+<path class="chip__det chip__det--mid" d="M448 159 h3 a7 7 0 0 1 0 14 h-3 z" style="animation:chip-click 7s linear infinite"/>
+<circle class="chip__src chip__src--on chip__src--inj" cx="541" cy="166" r="5.5" style="transform-box:fill-box;transform-origin:center;animation:chip-inject 7s linear infinite"/>
+<g class="chip__pulses">
+<path class="chip__pulse" d="M38 36H71C81 36 81 46 91 46H105C115 46 115 36 125 36H211C221 36 221 46 231 46H245C255 46 255 36 265 36H351C361 36 361 46 371 46H385C395 46 395 36 405 36H491C501 36 501 46 511 46H525C535 46 535 36 545 36H631C641 36 641 46 651 46H665C675 46 675 36 685 36H771C781 36 781 46 791 46H805C815 46 815 36 825 36H896" style="animation:chip-flow 7s linear infinite"/>
+<path class="chip__pulse chip__pulse--dim" d="M38 62H71C81 62 81 52 91 52H105C115 52 115 62 125 62H141C151 62 151 72 161 72H175C185 72 185 62 195 62H211C221 62 221 52 231 52H245C255 52 255 62 265 62H281C291 62 291 72 301 72H315C325 72 325 62 335 62H351C361 62 361 52 371 52H385C395 52 395 62 405 62H421C431 62 431 72 441 72H455C465 72 465 62 475 62H491C501 62 501 52 511 52H525C535 52 535 62 545 62H561C571 62 571 72 581 72H595C605 72 605 62 615 62H631C641 62 641 52 651 52H665C675 52 675 62 685 62H701C711 62 711 72 721 72H735C745 72 745 62 755 62H771C781 62 781 52 791 52H805C815 52 815 62 825 62H841C851 62 851 72 861 72H875C885 72 885 62 895 62H896" style="animation:chip-flow 7s linear infinite"/>
+<path class="chip__pulse" d="M38 88H71C81 88 81 98 91 98H105C115 98 115 88 125 88H141C151 88 151 78 161 78H175C185 78 185 88 195 88H211C221 88 221 98 231 98H245C255 98 255 88 265 88H281C291 88 291 78 301 78H315C325 78 325 88 335 88H351C361 88 361 98 371 98H385C395 98 395 88 405 88H421C431 88 431 78 441 78H455C465 78 465 88 475 88H491C501 88 501 98 511 98H525C535 98 535 88 545 88H561C571 88 571 78 581 78H595C605 78 605 88 615 88H631C641 88 641 98 651 98H665C675 98 675 88 685 88H701C711 88 711 78 721 78H735C745 78 745 88 755 88H771C781 88 781 98 791 98H805C815 98 815 88 825 88H841C851 88 851 78 861 78H875C885 78 885 88 895 88H896" style="animation:chip-flow 7s linear infinite"/>
+<path class="chip__pulse chip__pulse--dim" d="M38 114H71C81 114 81 104 91 104H105C115 104 115 114 125 114H141C151 114 151 124 161 124H175C185 124 185 114 195 114H211C221 114 221 104 231 104H245C255 104 255 114 265 114H281C291 114 291 124 301 124H315C325 124 325 114 335 114H351C361 114 361 104 371 104H385C395 104 395 114 405 114H421C431 114 431 124 441 124H455C465 124 465 114 475 114H491C501 114 501 104 511 104H525C535 104 535 114 545 114H561C571 114 571 124 581 124H595C605 124 605 114 615 114H631C641 114 641 104 651 104H665C675 104 675 114 685 114H701C711 114 711 124 721 124H735C745 124 745 114 755 114H771C781 114 781 104 791 104H805C815 104 815 114 825 114H841C851 114 851 124 861 124H875C885 124 885 114 895 114H896" style="animation:chip-flow 7s linear infinite"/>
+<path class="chip__pulse" d="M38 140H71C81 140 81 150 91 150H105C115 150 115 140 125 140H141C151 140 151 130 161 130H175C185 130 185 140 195 140H211C221 140 221 150 231 150H245C255 150 255 140 265 140H281C291 140 291 130 301 130H315C325 130 325 140 335 140H351C361 140 361 150 371 150H385C395 150 395 140 405 140H421C431 140 431 130 441 130H455C465 130 465 140 475 140H561C571 140 571 130 581 130H595C605 130 605 140 615 140H631C641 140 641 150 651 150H665C675 150 675 140 685 140H701C711 140 711 130 721 130H735C745 130 745 140 755 140H771C781 140 781 150 791 150H805C815 150 815 140 825 140H841C851 140 851 130 861 130H875C885 130 885 140 895 140H896" style="animation:chip-flow 7s linear infinite"/>
+<path class="chip__pulse chip__pulse--dim" d="M38 166H71C81 166 81 156 91 156H105C115 156 115 166 125 166H211C221 166 221 156 231 156H245C255 156 255 166 265 166H351C361 166 361 156 371 156H385C395 156 395 166 405 166H448" style="animation:chip-flow 7s linear infinite"/>
+<path class="chip__pulse chip__pulse--dim" d="M547 166H631C641 166 641 156 651 156H665C675 156 675 166 685 166H771C781 166 781 156 791 156H805C815 156 815 166 825 166H896" style="animation:chip-flow-inj 7s linear infinite"/>
+</g>
+<circle class="chip__src chip__src--on" cx="31" cy="36" r="5.5"/>
+<circle class="chip__src chip__src--off" cx="31" cy="62" r="5.5"/>
+<circle class="chip__src chip__src--on" cx="31" cy="88" r="5.5"/>
+<circle class="chip__src chip__src--off" cx="31" cy="114" r="5.5"/>
+<circle class="chip__src chip__src--on" cx="31" cy="140" r="5.5"/>
+<circle class="chip__src chip__src--off" cx="31" cy="166" r="5.5"/>
+<path class="chip__det" d="M896 29 h3 a7 7 0 0 1 0 14 h-3 z"/>
+<path class="chip__det" d="M896 55 h3 a7 7 0 0 1 0 14 h-3 z"/>
+<path class="chip__det" d="M896 81 h3 a7 7 0 0 1 0 14 h-3 z"/>
+<path class="chip__det" d="M896 107 h3 a7 7 0 0 1 0 14 h-3 z"/>
+<path class="chip__det" d="M896 133 h3 a7 7 0 0 1 0 14 h-3 z"/>
+<path class="chip__det" d="M896 159 h3 a7 7 0 0 1 0 14 h-3 z"/>
+</svg>

@@ -1,0 +1,23 @@
+/* ==========================================================================
+    PHOTON THEME - DARK VERSION
+    ========================================================================== */
+
+html[data-theme="dark"] {
+    --paper                             : #101217;
+    --paper-2                           : #171a21;
+    --card                              : #151820;
+    --ink                               : #e9e6df;
+    --ink-soft                          : #a9adb7;
+    --rule                              : #282c35;
+    --accent                            : #93a8ff;
+    --accent-hover                      : #c3cfff;
+    --photon                            : #ff9a3d;
+    --photon-text                       : #ffb066;
+    --photon-wash                       : rgba(255, 154, 61, 0.14);
+    --chip-line                         : #3d4350;
+    --chip-det                          : #d9d5cc;
+    --chip-die                          : #13161c;
+    --figure-bg                         : #f4f2ee;
+
+    --global-dark-border-color          : #343945;
+}

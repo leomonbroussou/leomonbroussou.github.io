@@ -1,0 +1,29 @@
+# Research themes shown on the home page.
+# `glyph` is one of the icons in _includes/glyphs/ (coupler, hamming, fourier).
+# `papers` lists publication pages (their `permalink`); the full title and venue
+# are read from the publication itself, so they stay in sync automatically.
+
+- title: "Photonic quantum computing"
+  glyph: coupler
+  text: "Algorithms for linear-optical hardware: adaptive state injection, boson sampling beyond the dilute regime, and the boundary between trainability and classical simulability in passive linear optics. At QSL I lead the photonic research of the NQCC testbed project."
+  papers:
+    - "/publication/2025-07-01-photonic-state-injection"
+    - "/publication/2025-11-01-photonic-qcnn-adaptive-state-injection"
+    - "/publication/2026-04-01-boson-sampling-dilute-regime"
+    - "/publication/2026-07-27-classical-simulation-passive-linear-optics"
+
+- title: "Symmetry-preserving quantum machine learning"
+  glyph: hamming
+  text: "Hamming-weight and subspace-preserving circuits that mimic classical neural networks (data loaders, convolutional and graph architectures) and what their symmetries imply for trainability, expressivity and scalability."
+  papers:
+    - "/publication/2025-05-15-hamming-weight-preserving-qml"
+    - "/publication/2025-03-01-subspace-preserving-qcnn"
+    - "/publication/2026-06-25-scalable-quantum-graph-neural-networks"
+
+- title: "Quantum vs. classical learning"
+  glyph: fourier
+  text: "When can a quantum model learn something a classical one cannot? I study the Fourier structure of parameterised circuits, classical surrogates and dequantization, and the role of concentration."
+  papers:
+    - "/publication/2025-09-03-quantum-fourier-models"
+    - "/publication/2026-01-01-quantum-classical-disagree"
+    - "/publication/2026-07-27-classical-simulation-passive-linear-optics"
